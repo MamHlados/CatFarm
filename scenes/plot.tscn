@@ -1,0 +1,66 @@
+[gd_scene load_steps=9 format=3 uid="uid://yt785g1sjcmi"]
+
+[ext_resource type="Script" path="res://scripts/Plot.gd" id="1_qq7ng"]
+[ext_resource type="Texture2D" uid="uid://c45po0k4t0enr" path="res://assets/Carrot.png" id="2_f2ss7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wcfns"]
+atlas = ExtResource("2_f2ss7")
+region = Rect2(1120, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slcfu"]
+atlas = ExtResource("2_f2ss7")
+region = Rect2(320, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvkw6"]
+atlas = ExtResource("2_f2ss7")
+region = Rect2(480, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nf2wn"]
+atlas = ExtResource("2_f2ss7")
+region = Rect2(640, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2wwx"]
+atlas = ExtResource("2_f2ss7")
+region = Rect2(800, 0, 160, 160)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tjy3a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wcfns")
+}],
+"loop": true,
+"name": &"empty",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slcfu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jvkw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nf2wn")
+}],
+"loop": false,
+"name": &"growing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2wwx")
+}],
+"loop": false,
+"name": &"ready",
+"speed": 5.0
+}]
+
+[node name="Plot" type="Node2D"]
+script = ExtResource("1_qq7ng")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 1
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("SpriteFrames_tjy3a")
+animation = &"empty"

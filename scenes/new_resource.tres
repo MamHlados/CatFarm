@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CropData" load_steps=3 format=3 uid="uid://jg45312035oe"]
+
+[ext_resource type="Texture2D" uid="uid://blc4lloxcnu8e" path="res://assets/CarrotIcon.png" id="1_55rih"]
+[ext_resource type="Script" path="res://scripts/Classes/cropData.gd" id="1_qlcjq"]
+
+[resource]
+script = ExtResource("1_qlcjq")
+id = &""
+display_name = ""
+base_time = 5.0
+base_yield = 1
+icon = ExtResource("1_55rih")

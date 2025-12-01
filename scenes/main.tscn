@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ck1xh34eqf00p"]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_o8ux3"]
+[ext_resource type="PackedScene" uid="uid://crcwd6p8jp4cw" path="res://scenes/field.tscn" id="2_ddikc"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_o8ux3")
+
+[node name="Field" parent="." instance=ExtResource("2_ddikc")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="CoinsLabel" type="Label" parent="CanvasLayer"]
+offset_right = 61.0
+offset_bottom = 23.0
+text = "Coins: 0"
